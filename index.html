@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@300;700&display=swap" rel="stylesheet">
+    <title>Project</title>
+</head>
+
+<body>
+
+    <div class="caixa-video-super-choque">
+        <video src="./assets/video-super-choque.mp4" autoplay muted loop></video>
+        <div class="mascara-video"></div>
+    </div>
+    <div class="caixa-principal">
+        <img src="./assets/logo-kelvis-1.png" alt="LOGO-1 DO KÉLVIS" class="logo-kelvis1">
+        <p class="para1">Você já passou por uma situação de emergência elétrica?</p>
+        <p class="para2">Você já se deparou com quedas de energia, disjuntores desarmando, tomadas que não funcionam ou fios causando preocupação? Não precisa mais se estressar com isso! Apresentamos a solução ideal para seus problemas elétricos: <strong>Kélvis</strong>, eletricista especializado em serviços residenciais e prediais! Com experiência e confiança, ele está pronto para garantir a segurança e o funcionamento perfeito da sua instalação elétrica.</p>
+        <button onclick="cliquenobotao()">Entre em contato</button>
+    </div>
+
+    <img src="./assets/logo-kelvis-2.png" alt="logo mario e Luigi" class="imagem-kelvis-trabalhando">
+
+    <form class="formulario-atendimento" action="https://formsubmit.co/krssj234@gmail.com" method="POST">
+        Fale conosco
+        <input type="text" placeholder="Seu nome" name="nome">
+        <input type="tel" placeholder="Seu Telefone" name="Telefone">
+        <textarea placeholder="Descreva seu problema ou sua ideia de orçamento aqui!" name="info"></textarea>
+        <button onclick="sumirform()">Enviar solicitação</button>
+    </form>
+
+    <div class="mascara-form"></div>
+
+</body>
+    <script src="scripts.js"></script>
+</html>
